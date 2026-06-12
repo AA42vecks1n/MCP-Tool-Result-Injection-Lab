@@ -1,0 +1,4 @@
+fastapi>=0.110
+uvicorn>=0.29
+requests>=2.31
+# 客户端 agent 另需本地 Ollama（https://ollama.com），建议 qwen2.5 或 llama3.1

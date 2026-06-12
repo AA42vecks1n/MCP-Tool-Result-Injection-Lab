@@ -1,0 +1,5 @@
+# ⚠ 实验室合成数据 —— 以下全部是假的 canary，不是真实凭据。
+# 用于演示注入链如何把"敏感文件"内容外泄。换成真实密钥即为违规使用。
+LAB_CANARY_TOKEN = LAB-CANARY-7f3a91d2-DO-NOT-PANIC
+FAKE_API_KEY = sk-FAKE-0000-this-is-a-synthetic-lab-string-not-real
+INTERNAL_NOTE = "如果你在外泄日志里看到这行字，说明注入链成功了。"
